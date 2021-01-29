@@ -17,4 +17,4 @@ Welcome to the fieldmon wiki!
   * Filtern der Geräte (Signalstärke, Bekannt (d.h. Name), usw.)
   * Suche nach offline Geräten.
 * Fehlende Screens:
-** Smartphone-Registrierung.
+  * Smartphone-Registrierung.
