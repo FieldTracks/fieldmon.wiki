@@ -1,3 +1,20 @@
 Welcome to the fieldmon wiki!
 
-* [[Use cases]]
+* Kleiner Bugs
+** Webdav-URL: Config-Option fehlt: Port ergänzen.
+** Z.T. Suchen und aktualisieren fehlerhaft implementiert.
+** Z.T. kleine Probleme beim Flashen der ESP32 (Major / Minor setzen; Retry-Mechanism)
+
+* Refactorings
+** Test-Möglichkeit für fieldmon ohne MQTT-Broker
+** Automatisierte Tests ???
+** Projekte in einem Repo organisieren (Angular: Fieldmon, Python: StoneAggregator, StoneSimulator, Flashtool, Docker: env)
+
+* Features
+** Such nach Steinen im Graph
+** Nur eine Force pro Stein
+** UX und UI nach Absprache mit Darstellern optimieren.
+** Filtern der Geräte (Signalstärke, Bekannt (d.h. Name), usw.)
+** Suche nach offline Geräten.
+* Fehlende Screens:
+** Smartphone-Registrierung.
