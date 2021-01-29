@@ -16,5 +16,7 @@ Welcome to the fieldmon wiki!
   * UX und UI nach Absprache mit Darstellern optimieren.
   * Filtern der Geräte (Signalstärke, Bekannt (d.h. Name), usw.)
   * Suche nach offline Geräten.
+  * PWA / Installation
+
 * Fehlende Screens:
   * Smartphone-Registrierung.
