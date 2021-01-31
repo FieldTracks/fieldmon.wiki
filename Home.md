@@ -1,6 +1,6 @@
 Welcome to the fieldmon wiki!
 
-* Kleiner Bugs
+* Kleinere Bugs
   * Webdav-URL: Config-Option fehlt: Port ergänzen.
   * Z.T. Suchen und aktualisieren fehlerhaft implementiert.
   * Z.T. kleine Probleme beim Flashen der ESP32 (Major / Minor setzen; Retry-Mechanism)
@@ -23,3 +23,7 @@ Welcome to the fieldmon wiki!
 
 * Fehlende Screens:
   * Smartphone-Registrierung.
+  * Benutzer-Verwaltung (aktuell nicht wichtig)
+
+* Ideensammlung
+  * ESP32-Installation mit WebUSB
