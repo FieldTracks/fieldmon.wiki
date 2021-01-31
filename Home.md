@@ -9,7 +9,7 @@ Welcome to the fieldmon wiki!
   * Test-Möglichkeit für fieldmon ohne MQTT-Broker
   * Automatisierte Tests ???
   * Projekte in einem Repo organisieren (Angular: Fieldmon, Python: StoneAggregator, StoneSimulator, Flashtool, Docker: env)
-  * Was macht der MQTT-Adapter? (Aufteilung funktionalität fachliche Services <-> Adapter)
+  * Was macht der MQTT-Adapter? (Aufteilung Funktionalität fachliche Services <-> Adapter)
 
 * Features
   * Such nach Steinen im Graph
