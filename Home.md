@@ -9,6 +9,7 @@ Welcome to the fieldmon wiki!
   * Test-Möglichkeit für fieldmon ohne MQTT-Broker
   * Automatisierte Tests ???
   * Projekte in einem Repo organisieren (Angular: Fieldmon, Python: StoneAggregator, StoneSimulator, Flashtool, Docker: env)
+  * Was macht der MQTT-Adapter? (Aufteilung funktionalität fachliche Services <-> Adapter)
 
 * Features
   * Such nach Steinen im Graph
@@ -17,6 +18,8 @@ Welcome to the fieldmon wiki!
   * Filtern der Geräte (Signalstärke, Bekannt (d.h. Name), usw.)
   * Suche nach offline Geräten.
   * PWA / Installation
+  * zlib-compressed MQTT
+  * Error-Log / kaputtes JSON
 
 * Fehlende Screens:
   * Smartphone-Registrierung.
