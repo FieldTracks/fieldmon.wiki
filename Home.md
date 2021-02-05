@@ -20,6 +20,7 @@ Welcome to the fieldmon wiki!
   * PWA / Installation
   * zlib-compressed MQTT
   * Error-Log / kaputtes JSON
+  * Deutsche Texte, Lokalisierung
 
 * Fehlende Screens:
   * Smartphone-Registrierung.
